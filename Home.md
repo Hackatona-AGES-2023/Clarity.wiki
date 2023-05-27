@@ -33,7 +33,7 @@ Para o desenvolvimento da extensão, optamos por utilizar as seguintes tecnologi
 - [Figma](https://www.figma.com/file/kK4ddNcX3mln0w9z4PNOWK/Untitled?type=design&node-id=0-1)
 
 ## Metodologia Utilizada: XP
-### Práticas
+#### Práticas:
 * Pair Programming
 * Sit Together
 * Energized Work
