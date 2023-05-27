@@ -8,7 +8,7 @@ O Projeto de Detecção e Substituição de Ambiguidades em Textos é uma inicia
  - Substituição do texto por um mais acessivel
  - Interface simples e intuitiva
 
-## Fases até chegar ao desenvolvimento
+## Fases
 
 **Análise de Requisitos**: Nesta fase inicial, foi realizada uma análise detalhada dos requisitos do projeto, levando em consideração as diferentes opções de implementação discutidas, como uma extensão no navegador ou um site de leitura de texto. As necessidades específicas das pessoas com dificuldades cognitivas foram identificadas e consideradas para determinar a abordagem mais adequada.
 
