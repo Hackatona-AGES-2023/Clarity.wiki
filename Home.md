@@ -1,7 +1,7 @@
 # Bem-vindo a Clarity wiki!
 
 ## Descrição
-O Projeto de Detecção e Substituição de Ambiguidades em Textos é uma iniciativa inovadora no campo da inteligência artificial, desenvolvida com o foco em auxiliar pessoas com dificuldades cognitivas na interpretação de textos ambíguos. Essas dificuldades podem resultar em mal-entendidos, falta de clareza e barreiras na comunicação para esse grupo de indivíduos.
+O Projeto de Detecção e Substituição de Ambiguidades em Textos é uma iniciativa inovadora no campo da inteligência artificial, desenvolvida com o foco em auxiliar pessoas com dificuldades cognitivas na interpretação de textos ambiguos. Essas dificuldades podem resultar em mal-entendidos, falta de clareza e barreiras na comunicação para esse grupo de indivíduos.
 
 ## Principais recursos planejados
  - Detecção de ambiguidade
