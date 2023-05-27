@@ -65,3 +65,12 @@ Como um usuário do site de detecção e substituição de ambiguidades:
 
 <img src="https://github.com/Hackatona-AGES-2023/Clarity/assets/105082814/bc507b7a-b0a1-4fb1-b141-7cd2a74441d7" width="450">
 
+## Routes
+```
+post('/exec')
+body: {
+     message: string,
+     isGpt: boolean
+}
+``
+
