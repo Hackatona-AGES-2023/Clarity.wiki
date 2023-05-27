@@ -41,25 +41,25 @@ Para o desenvolvimento da extensão, optamos por utilizar as seguintes tecnologi
 ## User Stories
 
 Como um usuário da extensão de detecção e substituição de ambiguidades:
-  - [ ] Eu gostaria de poder selecionar um trecho de texto em uma página no Chrome e receber substituições claras e não ambíguas para as expressões ambíguas presentes nesse trecho selecionado.
+  - [x] Eu gostaria de poder selecionar um trecho de texto em uma página no Chrome e receber substituições claras e não ambíguas para as expressões ambíguas presentes nesse trecho selecionado.
 
-  - [ ] Eu gostaria que a extensão fosse fácil de usar, com uma interface intuitiva que me permita ativar e desativar facilmente a funcionalidade de detecção e substituição de ambiguidades.
+  - [x] Eu gostaria que a extensão fosse fácil de usar, com uma interface intuitiva que me permita ativar e desativar facilmente a funcionalidade de detecção e substituição de ambiguidades.
 
-  - [ ] Eu gostaria que a extensão funcionasse de forma eficiente e responsiva, oferecendo substituições em tempo real, sem afetar negativamente o desempenho do navegador.
+  - [x] Eu gostaria que a extensão funcionasse de forma eficiente e responsiva, oferecendo substituições em tempo real, sem afetar negativamente o desempenho do navegador.
 
 Como um usuário do site de detecção e substituição de ambiguidades:
 
-  - [ ] Eu gostaria de poder inserir um texto escrito no site e receber substituições claras e não ambíguas para as expressões ambíguas presentes nesse texto.
+  - [x] Eu gostaria de poder inserir um texto escrito no site e receber substituições claras e não ambíguas para as expressões ambíguas presentes nesse texto.
 
-  - [ ] Eu gostaria de ver o resultado das substituições de forma clara e organizada, para que eu possa entender facilmente as mudanças feitas no texto original.
+  - [x] Eu gostaria de ver o resultado das substituições de forma clara e organizada, para que eu possa entender facilmente as mudanças feitas no texto original.
 
-  - [ ] Eu gostaria de poder copiar o texto substituído do site para utilizá-lo em outros contextos ou plataformas.
+  - [x] Eu gostaria de poder copiar o texto substituído do site para utilizá-lo em outros contextos ou plataformas.
 
-  - [ ] Eu gostaria de ter acesso a informações adicionais sobre ambiguidades em textos, incluindo dicas e orientações para melhorar minha compreensão e comunicação escrita.
+  - [x] Eu gostaria de ter acesso a informações adicionais sobre ambiguidades em textos, incluindo dicas e orientações para melhorar minha compreensão e comunicação escrita.
 
-  - [ ] Eu gostaria de poder facilmente ter acesso a informações sobre como o site funciona. Isso me forneceria uma visão geral do processo de detecção e substituição de ambiguidades, além de instruções claras sobre como utilizar a ferramenta de maneira eficiente.
+  - [x] Eu gostaria de poder facilmente ter acesso a informações sobre como o site funciona. Isso me forneceria uma visão geral do processo de detecção e substituição de ambiguidades, além de instruções claras sobre como utilizar a ferramenta de maneira eficiente.
 
-  - [ ] Eu gostaria de ter a opção de visualizar as respostas de diferentes inteligências artificiais, a fim de tomar a melhor decisão ao reformular o texto.
+  - [x] Eu gostaria de ter a opção de visualizar as respostas de diferentes inteligências artificiais, a fim de tomar a melhor decisão ao reformular o texto.
 
 ## Estrutua Final da aplicação
 
