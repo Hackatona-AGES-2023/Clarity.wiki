@@ -57,4 +57,6 @@ Como um usuário do site de detecção e substituição de ambiguidades:
 
   - [ ] Eu gostaria de ter acesso a informações adicionais sobre ambiguidades em textos, incluindo dicas e orientações para melhorar minha compreensão e comunicação escrita.
 
-  - [ ] Eu gostaria de poder facailmente ter acesso a informação de como o site funciona.
+  - [ ] Eu gostaria de poder facilmente ter acesso a informações sobre como o site funciona. Isso me forneceria uma visão geral do processo de detecção e substituição de ambiguidades, além de instruções claras sobre como utilizar a ferramenta de maneira eficiente.
+
+  - [ ] Eu gostaria de ter a opção de visualizar as respostas de diferentes inteligências artificiais, a fim de tomar a melhor decisão ao reformular o texto.
