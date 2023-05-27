@@ -54,3 +54,5 @@ Como um usuário do site de detecção e substituição de ambiguidades:
   - [ ] Eu gostaria de poder copiar o texto substituído do site para utilizá-lo em outros contextos ou plataformas.
 
   - [ ] Eu gostaria de ter acesso a informações adicionais sobre ambiguidades em textos, incluindo dicas e orientações para melhorar minha compreensão e comunicação escrita.
+
+  - [ ] Eu gostaria de poder facailmente ter acesso a informação de como o site funciona.
