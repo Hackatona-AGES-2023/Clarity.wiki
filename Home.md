@@ -72,5 +72,5 @@ body: {
      message: string,
      isGpt: boolean
 }
-``
+```
 
