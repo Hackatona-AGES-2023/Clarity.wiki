@@ -27,6 +27,14 @@ Para o desenvolvimento da extensão, optamos por utilizar as seguintes tecnologi
 
 - **Soffos IA:** Para a parte de detecção e eliminação de ambiguidades em textos, decidimos utilizar a IA Soffos. A Soffos é uma IA desenvolvida especificamente para processamento de linguagem natural e possui capacidades avançadas de análise e compreensão textual. Sua utilização nos permite aproveitar uma solução de IA já existente, otimizando o tempo e recursos necessários para desenvolver uma tecnologia semelhante do zero. A Soffos será integrada à nossa ferramenta para detectar ambiguidades e gerar substituições claras e não ambíguas.
 
+## Metodologia Utilizada: XP
+
+### Práticas
+* Pair Programming
+* Sit Together
+* Energized Work
+
+
 
 ## User Stories
 
