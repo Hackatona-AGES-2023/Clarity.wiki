@@ -74,3 +74,8 @@ body: {
 }
 ```
 
+## Como utilizar cada parte do projeto
+- [Frontend](https://github.com/Hackatona-AGES-2023/Clarity/tree/main/frontend)
+- [Extensão](https://github.com/Hackatona-AGES-2023/Clarity/tree/main/extension)
+- [Backend](https://github.com/Hackatona-AGES-2023/Clarity/tree/main/backend)
+
