@@ -29,14 +29,14 @@ Para o desenvolvimento da extensão, optamos por utilizar as seguintes tecnologi
 
 - **ChatGPT:** Também utilizado para detectação e eliminação de ambiguidade. O ChatGPT disponibilza respostas de forma mais rápida que a Soffos IA, porém sem tanta exatidão, além de ter mais cuidado com a mensagem enviada para receber a resposta desejada.
 
-## Metodologia Utilizada: XP
+## Prototype
+- [Figma](https://www.figma.com/file/kK4ddNcX3mln0w9z4PNOWK/Untitled?type=design&node-id=0-1)
 
+## Metodologia Utilizada: XP
 ### Práticas
 * Pair Programming
 * Sit Together
 * Energized Work
-
-
 
 ## User Stories
 
